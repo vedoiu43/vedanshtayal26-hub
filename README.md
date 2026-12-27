@@ -6,8 +6,8 @@
 </p>
 
 ### 🚀 What I'm Working On
-- **Python 100 Days:** Building consistency daily (basics, `input()`, typecasting, math operators)
-- **Next Builds:** A Student Data Tracker & an early prototype of **Butler AI**
+- **Python learning** Building consistency daily (basics, `input()`, typecasting, math operators)
+- **Next Builds:** Building small CLI tools, automation scripts, and exploring AI APIs
 - **Focus:** Real code and small working projects > hype
 
 ### 🛠️ Languages and Tools
